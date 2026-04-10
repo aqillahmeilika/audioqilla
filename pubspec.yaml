@@ -1,0 +1,22 @@
+name: smart_media_hub
+
+description: A new Flutter project.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  video_player: ^2.9.2
+  audioplayers: ^6.1.0
+  file_picker: ^8.1.2
+  shared_preferences: ^2.2.2 # 🔥 TAMBAHAN CHALLENGE 4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/audio/
+    - assets/video/
